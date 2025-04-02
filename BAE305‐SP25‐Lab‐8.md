@@ -7,7 +7,7 @@
 **Submitted 4/02/2025** 
 
 # Introduction/Summary
-Lab 8 is focused on .
+Emily!
 
 # Materials/Testing Equipment 
 
@@ -71,4 +71,4 @@ The minimum speed to move the complete car is 33. We tested this by finding
 
 # Conclusion
 
-In conclusion, lol.
+Chloe
