@@ -86,6 +86,8 @@ This lab builds on work from previous labs by using the assembled SparkFun Robot
 We used the code from a prior lab, lab 6, and made sure the car moved. The code will is inserted below:
 
 
+
+```cpp
 //the right motor will be controlled by the motor A pins on the motor driver
 const int AIN1 = 7;           //control pin 1 on the motor driver for the right motor
 const int AIN2 = 6;            //control pin 2 on the motor driver for the right motor
@@ -263,6 +265,8 @@ void leftMotor(int motorSpeed)                        //function for driving the
 
   
 }
+
+```
 
 
 
