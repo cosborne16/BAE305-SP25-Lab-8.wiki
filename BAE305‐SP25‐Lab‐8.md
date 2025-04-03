@@ -84,21 +84,6 @@ This lab builds on work from previous labs by using the assembled SparkFun Robot
 **Part 1: Assemble and test your robot** 
 
 We used the code from a prior lab, lab 6, and made sure the car moved. The code will is inserted below:
-/*
-  SparkFun Inventor’s Kit
-  Circuit 5B - Remote Control Robot
-
-  Control a two wheeled robot by sending direction commands through the serial monitor.
-  This sketch was adapted from one of the activities in the SparkFun Guide to Arduino.
-  Check out the rest of the book at
-  https://www.sparkfun.com/products/14326
-
-  This sketch was written by SparkFun Electronics, with lots of help from the Arduino community.
-  This code is completely free for any use.
-
-  View circuit diagram and instructions at: https://learn.sparkfun.com/tutorials/sparkfun-inventors-kit-experiment-guide---v40
-  Download drawings and code at: https://github.com/sparkfun/SIK-Guide-Code
-*/
 
 
 //the right motor will be controlled by the motor A pins on the motor driver
@@ -278,6 +263,7 @@ void leftMotor(int motorSpeed)                        //function for driving the
 
   
 }
+
 
 
 **Part 2: Develop the App** 
