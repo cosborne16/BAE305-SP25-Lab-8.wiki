@@ -304,4 +304,4 @@ The minimum speed to move the complete car is 33. We tested this by starting at 
 
 # Conclusion
 
-Lab 8 challenged both Emily and I, but we both learned a lot about app development and the ability to use the simple idea of blocks to create your code.  
+Lab 8 challenged both Emily and I, but we learned a lot about app development and the ability to use blocks to create the communication between the app and the car. While we were able to build the car and ensure it was working properly from our code used in Lab 6, we encountered challenges in fully integrating the app and the robot, using the app to control the car. We continued to change and try different approaches within the blocks section, and debug through testing, but we ran out of time. Although we did not finish step 2 and get to step 3, enabling the Bluetooth wireless remote, we gained a foundation in using MIT App Inventor, which may be useful for future labs or senior design. After reflecting on this lab, we will refine our approach in future labs to troubleshoot and use critical thinking to get closer to our end goal.
