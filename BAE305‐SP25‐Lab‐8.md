@@ -38,9 +38,9 @@ This lab builds on work from previous labs by using the assembled SparkFun Robot
 > Picture 1; Spark's Kit
 
 
-# Test Procedures Emily:)
+# Test Procedures
 
-** Part 1 – Assemble and test your robot **
+**Part 1 – Assemble and test your robot**
 
 1. Assemble your robot by attaching the wheels to the motors used in Lab 6. Attach the wheel/motor assembly to the chassis being careful with the alignment. 
 
@@ -54,13 +54,13 @@ This lab builds on work from previous labs by using the assembled SparkFun Robot
 
   
 
-** Part 2 – Develop the App **
+**Part 2 – Develop the App**
 
 1. Create an account and log in to the App Inventor 2 Web-based tool. 
 
 ![image](https://github.com/user-attachments/assets/c64c9477-913e-4aa6-8989-e76375276350)
 
-> Figure 3: Account Created using App Inventor Website.
+> Picture 3: Account created using app inventor website and starting to build the app.
 
 2. Create a new project and give it a descriptive name, use the team members’ names so that the name is different from any other app in the lab. 
 
@@ -72,14 +72,14 @@ This lab builds on work from previous labs by using the assembled SparkFun Robot
 
 ![image](https://github.com/user-attachments/assets/2a3ddb97-c778-4c8f-86df-2d30a4e34c0a)
 
-> Figure 4: Example of some blocks that were added to our app. 
+> Picture 4: Example of some blocks that were added to our app. 
 
 6. Use the block “call serialObject.WriteSerial.data” and a regular “text” block to send the commands to the RedBoard.  
 
 7. Build your app (Build>Android App (.apk)) and use the QR code to install it on your phone to test it using a USB-C to USB-A adapter and the regular Arduino cable to connect your phone to the RedBoard. Connect the battery pack and test your remote control. 
  
 
-# Results Chloe:)
+# Results
 
 **Part 1: Assemble and test your robot** 
 
@@ -267,34 +267,41 @@ void leftMotor(int motorSpeed)                        //function for driving the
 }
 
 ```
-
+> Figure 1: Code from Arduino IDE to make the car move 
 
 
 **Part 2: Develop the App** 
 
+The App we created to work with the car through the App Inventor website is shown below, along with what we had in the blocks section. The blocks section is the "code" that assigns the function to each of the buttons, in turn making the car move depending on what speed and direction you choose.
+
 ![App on Phone Lab 8](https://github.com/user-attachments/assets/64852c4e-6dcf-45fa-8464-6f1756d2e304)
-> Picture 2; The App we developed to move the car based on speed and direction
+> Picture 4: The App we developed to move the car based on speed and direction
 
 ![Screenshot 2025-03-26 213909](https://github.com/user-attachments/assets/43db3e6d-d067-4b00-8b5d-6023839704fa)
-> Picture 3; This is the blocks
+> Picture 5: This is the blocks
+
 
 **Part 3: Wireless Remote** 
+
 We did not make it to this part of the lab.
 
-### Discussion of Results Chloe :)
+### Discussion of Results
 
-Part 1: The code we have provided was what we used in lab 6 to get our car to move when entering either f, b, l, r, for direction, and 50, 150, or 255 for speed. This helped us make sure our car was working and able to do these movements with something we had done the previous lab.
+Part 1: The code we have provided was what we used in lab 6 to get our car to move when entering either f, b, l, r, for direction, and 50, 150, or 255 for speed. This helped us make sure our car was working and able to do these movements with something we had done in the previous lab.
 
-Part 2: We did not finish part two,  but we completed all of the steps up to the app completely working with the car. We created the app in the App Inventor 2 Web-based tool, adding the initializer, label, and two "ListPicker" buttons to be able to choose what speed you wanted and what direction you wanted to set the car to. The blocks are what makes up the code 
+Part 2: We did not finish part two,  but we completed all of the steps up to the app completely working with the car. We created the app in the App Inventor 2 Web-based tool, adding the initializer, label, and two "ListPicker" buttons to be able to choose what speed you wanted and what direction you wanted to set the car to. The blocks are what make up the code, and this is the part that we could not get completely correct to finalize and publish our app.
 
 Part 3: We did not make it to this part of the lab.
 
 # Discussion
 
-### Part 1 Discussion Question: In Lab 6 we found out what was the minimum speed that will move the motors. What is the minimum speed that will move the complete car?
+### Part 1 Discussion Question: 
+
+In Lab 6 we found out what was the minimum speed that will move the motors. What is the minimum speed that will move the complete car?
 
 The minimum speed to move the complete car is 33. We tested this by starting at 50, the slowest speed we had as an option for moving the car, then used trial and error, decreasing the speed we entered. For any number below 33 for speed, the car did not move, so the minimum is 33.
 
 
 # Conclusion
-Lab 8 challenged both Emily and I, but we did both learn a lot about app development and navigating the __ website. 
+
+Lab 8 challenged both Emily and I, but we both learned a lot about app development and the ability to use the simple idea of blocks to create your code.  
