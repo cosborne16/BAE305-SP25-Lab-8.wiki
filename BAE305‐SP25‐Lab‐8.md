@@ -7,7 +7,9 @@
 **Submitted 4/02/2025** 
 
 # Introduction/Summary
-Emily!
+The objective of this lab is to develop a mobile app that can remotely control the SparkFun Robot car using serial and Bluetooth communication. Through this lab, we will explore the basics of mobile app development using MIT App Inventor, which is a web-based development tool designed for Android applications. By using Bluetooth communication, we aim to replace traditional USB connections to a computer with a wireless interface, enhancing the robot’s mobility and usability. 
+
+This lab builds on work from previous labs by using the assembled SparkFun Robot, which allows us to control its movement using commands sent from a mobile device. The lab is divided into three main parts: assembling and testing the robot, developing a basic remote-control app, and implementing Bluetooth functions for wireless control. Unfortunately, we ran out of time by the end of the lab and did not get to part 3, which includes Bluetooth functions.
 
 # Materials/Testing Equipment 
 
@@ -38,11 +40,41 @@ Emily!
 
 # Test Procedures Emily:)
 
-**Part 1: Assemble and test your robot** 
+** Part 1 – Assemble and test your robot **
 
-**Part 2: Develop the App** 
- 
-**Part 3: Wireless Remote** 
+1. Assemble your robot by attaching the wheels to the motors used in Lab 6. Attach the wheel/motor assembly to the chassis being careful with the alignment. 
+
+Figure __: Fully assembled motor car using SparkFun Inventor’s Kit. 
+
+2. Verify that the robot moves forward, backward, right, and left according to the commands sent via serial communications. 
+
+3. Locate the battery pack on the bottom of the robot such that it will not touch the floor when the binder clip is installed. 
+
+  
+
+** Part 2 – Develop the App **
+
+1. Create an account and log in to the App Inventor 2 Web-based tool. 
+
+Figure __: 
+
+2. Create a new project and give it a descriptive name, use the team members’ names so that the name is different from any other app in the lab. 
+
+Figure __: 
+
+3. In the Designer environment, insert one button to initialize the serial communications, one label to display any communication string received from the Arduino, and as many user interface objects as you need to move the car: forward, backwards, left, and right. 
+
+4. From the Connectivity section add a Serial component and from the Sensors section add a Clock component.  
+
+5. Switch to the Blocks environment and add the blocks shown in Figure __ to establish the communications after pressing the serial communications button.  
+
+Figure __ shows an example of this code. 
+
+6. Use the block “call serialObject.WriteSerial.data” and a regular “text” block to send the commands to the RedBoard.  
+
+Figure __: 
+
+7. Build your app (Build>Android App (.apk)) and use the QR code to install it on your phone to test it using a USB-C to USB-A adapter and the regular Arduino cable to connect your phone to the RedBoard. Connect the battery pack and test your remote control. 
  
 
 # Results Chloe:)
